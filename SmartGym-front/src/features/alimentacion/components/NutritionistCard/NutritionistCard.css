@@ -1,0 +1,61 @@
+.nutritionist-card {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+
+.nutritionist-card-title {
+  font-family: var(--font-title);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.nutritionist-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--color-bg-surface-secondary);
+  color: var(--color-primary);
+  margin: 0 auto;
+}
+
+.nutritionist-card-schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nutritionist-card-block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: var(--color-bg-surface-secondary);
+  border-radius: 10px;
+}
+
+.nutritionist-card-block-day {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.nutritionist-card-block-hours {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-info);
+}
+
+.nutritionist-card-cta {
+  margin-top: auto;
+}

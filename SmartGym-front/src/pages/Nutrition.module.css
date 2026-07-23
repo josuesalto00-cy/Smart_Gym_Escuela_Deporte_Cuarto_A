@@ -1,0 +1,101 @@
+/* Nutrition Page Styles */
+.nutritionPage {
+  padding: 0;
+}
+
+.nutritionHeader {
+  margin-bottom: 24px;
+}
+
+.nutritionTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.nutritionSubtitle {
+  color: var(--color-text-tertiary);
+  font-size: 14px;
+}
+
+.nutritionDailySummary {
+  background: var(--color-bg-surface);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  max-width: 600px;
+  margin-bottom: 16px;
+}
+
+.nutritionDailyHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.nutritionDailyLabel {
+  font-weight: 600;
+}
+
+.nutritionDailyTotal {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.nutritionDailyBar {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--color-bg-surface-secondary);
+  overflow: hidden;
+}
+
+.nutritionDailyProgress {
+  height: 100%;
+  background: var(--color-primary);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.nutritionDailyGoal {
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+  margin-top: 4px;
+}
+
+.nutritionMeals {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mealCard {
+  background: var(--color-bg-surface);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  max-width: 600px;
+}
+
+.mealCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.mealCardName {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.mealCardCalories {
+  font-size: 13px;
+  color: var(--color-text-tertiary);
+}
+
+.mealCardFoods {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin: 0;
+}

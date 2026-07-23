@@ -1,0 +1,232 @@
+.panel {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.calendarRow {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dayCell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 8px 0;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  border: none;
+  background: none;
+  transition: background 0.2s, color 0.2s;
+  min-width: 36px;
+  position: relative;
+}
+
+.dayCell:hover {
+  background: var(--color-bg-surface-hover);
+}
+
+.dayLabel {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+}
+
+.dayNumber {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.selected {
+  background: var(--color-primary) !important;
+}
+
+.selected .dayLabel {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.selected .dayNumber {
+  color: #FFFFFF;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+.hasTraining .dayNumber {
+  color: var(--color-text-primary);
+}
+
+.divider {
+  height: 1px;
+  background: var(--color-border);
+}
+
+.summary {
+  display: flex;
+  gap: 12px;
+  font-size: 11px;
+  color: var(--color-text-tertiary);
+}
+
+.summaryItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.summaryDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.summaryDot.completed {
+  background: var(--color-success);
+}
+
+.summaryDot.pending {
+  background: var(--color-warning);
+}
+
+.trainingsList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+
+.trainingsList::-webkit-scrollbar {
+  width: 4px;
+}
+
+.trainingsList::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.trainingsList::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+.trainingRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  background: var(--color-bg-surface-secondary);
+  border-radius: var(--radius-sm);
+}
+
+.trainingTime {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-primary);
+  min-width: 50px;
+  flex-shrink: 0;
+}
+
+.trainingInfo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.trainingName {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.trainingDuration {
+  font-size: 11px;
+  color: var(--color-text-tertiary);
+}
+
+.emptyDay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 0;
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+}
+
+@media (max-width: 768px) {
+  .panel {
+    padding: 10px;
+    gap: 8px;
+    overflow: hidden;
+    height: auto;
+    align-self: start;
+  }
+
+  .dayCell {
+    min-width: 40px;
+    padding: 6px 0;
+  }
+
+  .dayNumber {
+    font-size: 14px;
+  }
+
+  .summary {
+    gap: 8px;
+  }
+
+  .trainingsList {
+    flex: none;
+    overflow-y: visible;
+    gap: 4px;
+  }
+
+  .trainingRow {
+    padding: 6px 8px;
+    gap: 8px;
+  }
+
+  .emptyDay {
+    padding: 10px 0;
+  }
+
+  .calendarRow {
+    overflow-x: auto;
+    gap: 2px;
+    scrollbar-width: none;
+  }
+
+  .calendarRow::-webkit-scrollbar {
+    display: none;
+  }
+}

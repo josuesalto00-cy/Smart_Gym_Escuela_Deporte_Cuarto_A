@@ -1,0 +1,43 @@
+.bookingsPage { padding: 0; }
+
+.bookingsActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+}
+
+.bookingsToolbar {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.searchWrapper { flex: 1; min-width: 240px; }
+
+.bookingsContent { margin-top: 8px; }
+
+.bookingsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .bookingsHeader {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .bookingsToolbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .searchWrapper { min-width: 100%; }
+
+  .bookingsGrid {
+    grid-template-columns: 1fr;
+  }
+}

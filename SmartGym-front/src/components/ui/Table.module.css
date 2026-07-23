@@ -1,0 +1,26 @@
+.container {
+  background: var(--color-bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  overflow-x: auto;
+}
+
+.table { width: 100%; border-collapse: collapse; }
+
+.thead {
+  background: var(--color-bg-surface-secondary);
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.th { text-align: left; padding: 12px 20px; font-weight: 600; }
+.thCenter { text-align: center; }
+.thRight { text-align: right; }
+
+.tbody tr { border-top: 1px solid var(--color-border); font-size: 14px; }
+.tbody tr:hover { background: var(--color-bg-surface-hover); }
+
+.td { padding: 12px 20px; color: var(--color-text-primary); }
+.tdCenter { text-align: center; }
+.tdRight { text-align: right; }
+.tdDisabled { color: var(--color-text-disabled); }

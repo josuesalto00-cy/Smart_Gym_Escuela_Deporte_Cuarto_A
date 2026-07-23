@@ -1,0 +1,147 @@
+/* AdminSidebar Styles */
+.sidebar {
+  width: var(--sidebar-width);
+  height: 100vh;
+  background: var(--color-bg-surface);
+  border-right: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  transition: transform 0.3s;
+}
+
+.sidebarHeader {
+  padding: 20px 16px;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebarLogoImg {
+  height: 24px;
+  width: auto;
+  object-fit: contain;
+}
+
+.sidebarTitle {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.sidebarSection {
+  padding: 8px 8px 0;
+}
+
+.sidebarSectionLabel {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-tertiary);
+  padding: 8px 12px 4px;
+}
+
+.sidebarNav {
+  flex: 1;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow-y: auto;
+}
+
+.sidebarNavLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  transition: background 0.2s;
+  text-decoration: none;
+  color: var(--color-text-secondary);
+  font-weight: 400;
+}
+
+.sidebarNavLink:hover {
+  background: var(--color-bg-surface-hover);
+}
+
+.sidebarNavLinkActive {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.sidebarNavIcon {
+  flex-shrink: 0;
+}
+
+.sidebarDivider {
+  height: 1px;
+  background: var(--color-border);
+  margin: 4px 12px;
+}
+
+.sidebarBackLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  margin: 4px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  transition: background 0.2s;
+  text-decoration: none;
+  color: var(--color-text-tertiary);
+  font-weight: 500;
+}
+
+.sidebarBackLink:hover {
+  background: var(--color-bg-surface-hover);
+  color: var(--color-text-secondary);
+}
+
+.sidebarFooter {
+  padding: 12px 8px;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebarActions {
+  display: flex;
+  gap: 8px;
+}
+
+.sidebarLogoutBtn {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.sidebarLogoutBtn:hover {
+  background: var(--color-bg-surface-hover);
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none !important;
+  }
+}

@@ -1,0 +1,13 @@
+.filters {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+@media (max-width: 768px) {
+  .filters {
+    gap: 8px;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}

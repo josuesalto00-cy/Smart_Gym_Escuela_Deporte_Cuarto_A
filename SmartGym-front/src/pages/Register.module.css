@@ -1,0 +1,119 @@
+.registerPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+  padding: 20px;
+}
+
+.registerCard {
+  width: 100%;
+  max-width: 400px;
+  background: var(--color-bg-surface);
+  border-radius: var(--radius-xl);
+  padding: 40px;
+  border: 1px solid var(--color-border);
+}
+
+.registerHeader {
+  text-align: center;
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.closeBtn {
+  position: absolute;
+  top: -16px;
+  right: -16px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-tertiary);
+  transition: color 0.2s, background 0.2s;
+}
+
+.closeBtn:hover {
+  color: var(--color-text-primary);
+  background: var(--color-bg-surface-secondary);
+}
+
+.registerLogo {
+  margin: 0 auto;
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+}
+
+.registerBrand {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 12px;
+  color: var(--color-text-primary);
+}
+
+.registerTagline {
+  color: var(--color-text-tertiary);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.registerForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.registerError {
+  color: var(--color-error);
+  font-size: 13px;
+  text-align: center;
+}
+
+.registerSubmit {
+  width: 100%;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.registerSubmit:hover {
+  background: var(--color-primary-hover);
+}
+
+.registerSubmit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.registerSubmit:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.registerLogin {
+  text-align: center;
+  color: var(--color-text-tertiary);
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+.registerLoginLink {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.registerLoginLink:hover {
+  text-decoration: underline;
+}

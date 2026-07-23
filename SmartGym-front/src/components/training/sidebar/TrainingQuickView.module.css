@@ -1,0 +1,231 @@
+.card {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.periodTabs {
+  display: flex;
+  background: var(--color-bg-surface-secondary);
+  border-radius: var(--radius-sm);
+  padding: 2px;
+  gap: 2px;
+}
+
+.periodBtn {
+  padding: 2px 7px;
+  border: none;
+  background: none;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-text-tertiary);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.periodBtn:hover {
+  color: var(--color-text-secondary);
+}
+
+.periodActive {
+  background: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.circleSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.circleWrap {
+  position: relative;
+  width: 100px;
+  height: 100px;
+}
+
+.circleSvg {
+  transform: rotate(-90deg);
+}
+
+.circleProgress {
+  transition: stroke-dashoffset 0.6s ease;
+}
+
+.circleCenter {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circleValue {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.circleSub {
+  font-size: 11px;
+  color: var(--color-text-tertiary);
+  white-space: nowrap;
+}
+
+.metricsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.metricCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 8px 6px;
+  background: var(--color-bg-surface-secondary);
+  border-radius: var(--radius-sm);
+}
+
+.metricIcon {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.metricLabel {
+  font-size: 10px;
+  color: var(--color-text-tertiary);
+  line-height: 1;
+  text-align: center;
+}
+
+.metricValue {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  line-height: 1;
+  text-align: center;
+}
+
+.linearSection {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.progressLabel {
+  font-size: 11px;
+  color: var(--color-text-tertiary);
+  text-align: center;
+  line-height: 1;
+}
+
+.progressLabel strong {
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.linearTrack {
+  width: 100%;
+  height: 6px;
+  background: var(--color-bg-surface-hover);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.linearFill {
+  height: 100%;
+  background: var(--color-primary);
+  border-radius: 3px;
+  transition: width 0.6s ease;
+}
+
+.buttonSection {
+  margin-top: auto;
+}
+
+.skHeader {
+  display: flex;
+  justify-content: space-between;
+}
+
+.skLine {
+  background: var(--color-bg-surface-hover);
+  border-radius: 4px;
+  animation: shimmer 1.5s infinite;
+}
+
+.skCenter {
+  display: flex;
+  justify-content: center;
+}
+
+.skCircle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: var(--color-bg-surface-hover);
+  animation: shimmer 1.5s infinite;
+}
+
+.skRow {
+  height: 56px;
+  background: var(--color-bg-surface-hover);
+  border-radius: var(--radius-sm);
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 14px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-start;
+  }
+
+  .metricsRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .linearSection {
+    margin: 0 -14px;
+    padding: 0 14px;
+    width: calc(100% + 28px);
+  }
+}

@@ -1,0 +1,495 @@
+/* Profile Page - CV Style Layout */
+
+.profilePage {
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* ── Mobile Card ── */
+
+.mobileCard {
+  display: none;
+}
+
+.mobileImageContainer {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--color-bg-surface-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobileImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mobileImageFallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-disabled);
+}
+
+.mobileIdentityRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.mobileIdentity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.mobileName {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.mobileBio {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin: 6px 0 0 0;
+}
+
+.mobileStatsRow {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.mobileCounters {
+  display: flex;
+  gap: 16px;
+}
+
+.mobileCounter {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-text-tertiary);
+}
+
+.mobileCounterValue {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.mobileCounterLabel {
+  font-size: 13px;
+  color: var(--color-text-tertiary);
+}
+
+.mobileActionBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-surface-secondary);
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.mobileActionBtn:hover {
+  background: var(--color-bg-surface-hover);
+  color: var(--color-text-primary);
+}
+
+/* ── Role Dots ── */
+
+.roleDots {
+  display: flex;
+  gap: 5px;
+}
+
+.roleDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.roleDot_error { background: var(--color-error); }
+.roleDot_info { background: var(--color-info); }
+.roleDot_warning { background: var(--color-warning); }
+.roleDot_success { background: var(--color-success); }
+.roleDot_primary { background: var(--color-primary); }
+
+/* ── Banner ── */
+
+.banner {
+  background: var(--color-primary);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  margin-bottom: 24px;
+  color: white;
+}
+
+.bannerContent {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.bannerAvatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bannerAvatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bannerAvatarFallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.bannerInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.bannerNameRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.bannerName {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.bannerEmail {
+  font-size: 14px;
+  opacity: 0.8;
+  margin: 4px 0 0 0;
+}
+
+.bannerActions {
+  flex-shrink: 0;
+}
+
+.bannerEditBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.bannerEditBtn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ── Main Grid ── */
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(12px, 2vw, 24px);
+  min-width: 0;
+}
+
+.mainGrid > * {
+  min-width: 0;
+}
+
+/* ── Cards ── */
+
+.card {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+}
+
+.cardTitle {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  color: var(--color-text-primary);
+}
+
+/* ── Info List ── */
+
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.infoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.infoIcon {
+  color: var(--color-text-tertiary);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.infoLabel {
+  display: block;
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+  margin-bottom: 2px;
+}
+
+.infoValue {
+  display: block;
+  font-size: 14px;
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
+/* ── Stats ── */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.statCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--color-bg-surface-secondary);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.statText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.statValue {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+}
+
+.statLabel {
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+  margin-top: 2px;
+}
+
+/* ── Modal Form ── */
+
+.modalPreview {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.modalPreviewImg {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.modalPreviewFallback {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.modalLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.modalInput {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-text-primary);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.modalInput:focus {
+  border-color: var(--color-primary);
+}
+
+.modalDivider {
+  border-top: 1px solid var(--color-border);
+  margin: 4px 0;
+}
+
+.passwordError {
+  font-size: 12px;
+  color: var(--color-error);
+}
+
+/* ── Feedback ── */
+
+.feedback {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.feedback.success {
+  background: var(--color-success);
+  color: white;
+}
+
+.feedback.error {
+  background: var(--color-error);
+  color: white;
+}
+
+/* ── Animations ── */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fadeIn {
+  animation: fadeInUp 0.4s ease-out forwards;
+}
+
+.fadeInDelay1 {
+  animation-delay: 0.05s;
+  opacity: 0;
+}
+
+.fadeInDelay2 {
+  animation-delay: 0.1s;
+  opacity: 0;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 1024px) {
+  .mainGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .bannerContent {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .mobileCard {
+    display: block;
+    background: var(--color-bg-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .banner {
+    display: none;
+  }
+
+  .hideOnMobile {
+    display: none;
+  }
+
+  .mainGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .feedback {
+    margin-bottom: 12px;
+  }
+}

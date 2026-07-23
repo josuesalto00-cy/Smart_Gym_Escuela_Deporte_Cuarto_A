@@ -1,0 +1,119 @@
+.section { display: flex; flex-direction: column; gap: 10px; }
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.fieldGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.field { display: flex; flex-direction: column; gap: 2px; }
+
+.fieldLabel {
+  font-size: 13px;
+  color: var(--color-text-tertiary);
+}
+
+.fieldValue {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.participant {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.participantName {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.participantRole {
+  display: block;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.commentBlock {
+  padding: 12px;
+  background: var(--color-bg-surface-secondary);
+  border-left: 3px solid var(--color-primary);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 8px;
+}
+
+.timelineItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  padding-left: 16px;
+}
+
+.timelineItem::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+.timelineItem:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: calc(50% + 8px);
+  width: 2px;
+  height: calc(100% + 4px);
+  background: var(--color-border);
+}
+
+.timelineDate {
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+  min-width: 80px;
+}
+
+.timelineText {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.footerActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  width: 100%;
+}
+
+.footerActions .ghost:first-child {
+  margin-right: auto;
+}

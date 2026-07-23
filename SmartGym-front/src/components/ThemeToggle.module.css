@@ -1,0 +1,26 @@
+/* ThemeToggle Component Styles */
+.themeToggle {
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  cursor: pointer;
+  color: var(--color-text-primary);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.themeToggle:hover {
+  background: var(--color-bg-surface-hover);
+}
+
+.themeToggleIcon {
+  flex-shrink: 0;
+}
+
+.themeToggleLabel {
+  font-size: 14px;
+}

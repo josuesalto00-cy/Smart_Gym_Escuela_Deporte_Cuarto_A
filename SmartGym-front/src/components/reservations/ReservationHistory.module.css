@@ -1,0 +1,14 @@
+.td { font-size: 14px; padding: 12px 20px; color: var(--color-text-primary); }
+.tdCenter { text-align: center; }
+
+.professional {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+}

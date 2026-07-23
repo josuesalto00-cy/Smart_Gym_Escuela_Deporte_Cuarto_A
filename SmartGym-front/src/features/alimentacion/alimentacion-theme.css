@@ -1,0 +1,10 @@
+:root {
+  --font-title: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --violet: #8C7CF0;
+  --violet-dim: rgba(140, 124, 240, 0.14);
+  --amber-dim: rgba(245, 158, 11, 0.14);
+  --cyan-dim: rgba(96, 165, 250, 0.14);
+  --green-dim: rgba(34, 197, 94, 0.14);
+}

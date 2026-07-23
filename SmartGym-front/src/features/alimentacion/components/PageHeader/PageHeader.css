@@ -1,0 +1,18 @@
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-header-title {
+  font-family: var(--font-title);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin: 0 0 4px 0;
+}
+
+.page-header-subtitle {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--color-text-tertiary);
+  margin: 0;
+}

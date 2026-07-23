@@ -1,0 +1,71 @@
+/* AdminLayout Styles */
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--color-bg);
+  overflow-x: hidden;
+}
+
+.layoutMain {
+  margin-left: var(--sidebar-width);
+  flex: 1;
+  padding: clamp(12px, 2vw, 24px);
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.topBarLeft {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.topBarTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  color: var(--color-text-primary);
+}
+
+.topBarSubtitle {
+  font-size: 14px;
+  color: var(--color-text-tertiary);
+  margin: 4px 0 0 0;
+}
+
+.topBarRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    display: block;
+    min-height: 100vh;
+    overflow-x: visible;
+  }
+
+  .layoutMain {
+    margin-left: 0;
+    padding: clamp(10px, 2vw, 16px);
+    padding-bottom: 80px;
+    overflow-x: visible;
+  }
+
+  .topBar {
+    margin-bottom: 16px;
+  }
+
+  .topBarTitle {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,8 @@
+services:
+  ia-service:
+    build: .
+    container_name: ia-service
+    ports:
+      - "8080:8080"
+    environment:
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY}

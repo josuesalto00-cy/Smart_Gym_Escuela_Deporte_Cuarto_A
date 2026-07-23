@@ -1,0 +1,345 @@
+/* Settings Page */
+
+.settingsPage {
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* ── Feedback ── */
+
+.feedback {
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  animation: fadeIn 0.2s ease;
+}
+
+.feedback.success {
+  background: var(--color-success-soft, #dcfce7);
+  color: #166534;
+  border: 1px solid var(--color-success, #22c55e);
+}
+
+.feedback.error {
+  background: var(--color-error-soft, #fee2e2);
+  color: #991b1b;
+  border: 1px solid var(--color-error, #ef4444);
+}
+
+/* ── Content ── */
+
+.settingsContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Section ── */
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.sectionIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sectionIconPalette {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.sectionIconBell {
+  background: var(--color-warning-soft, #fef3c7);
+  color: var(--color-warning);
+}
+
+.sectionIconShield {
+  background: var(--color-info-soft, #dbeafe);
+  color: var(--color-info);
+}
+
+.sectionIconGlobe {
+  background: var(--color-success-soft, #dcfce7);
+  color: var(--color-success);
+}
+
+.sectionIconUser {
+  background: var(--color-bg-surface-secondary);
+  color: var(--color-text-secondary);
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.sectionDescription {
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+  margin: 2px 0 0 0;
+}
+
+.sectionBody {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Setting Row ── */
+
+.settingRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.settingRow + .settingRow {
+  border-top: 1px solid var(--color-border);
+}
+
+.settingRow:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: -2px;
+  border-radius: var(--radius-sm);
+}
+
+.settingInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.settingLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.settingLabelDanger {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-error);
+}
+
+.settingDescription {
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+}
+
+.settingArrow {
+  color: var(--color-text-tertiary);
+  flex-shrink: 0;
+}
+
+.settingArrowDanger {
+  color: var(--color-error);
+  flex-shrink: 0;
+}
+
+/* ── Color Preview ── */
+
+.settingRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.colorPreview {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.colorButton {
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-surface);
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.colorButton:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+/* ── Color Modal ── */
+
+.colorModal {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.colorModalLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.colorGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.colorPreset {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+  position: relative;
+}
+
+.colorPreset:hover {
+  transform: scale(1.1);
+}
+
+.colorPresetActive {
+  border-color: var(--color-text-primary);
+  box-shadow: 0 0 0 2px var(--color-bg-surface);
+}
+
+.colorCheck {
+  color: white;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+/* ── Custom Color ── */
+
+.customColorRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.customColorLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.customColorInputWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.customColorInput {
+  width: 36px;
+  height: 36px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  padding: 2px;
+  background: var(--color-bg-surface);
+}
+
+.customColorInput::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.customColorInput::-webkit-color-swatch {
+  border: none;
+  border-radius: 4px;
+}
+
+.customColorHex {
+  font-size: 13px;
+  font-family: monospace;
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+}
+
+/* ── Color Preview Bars ── */
+
+.colorPreviewLarge {
+  display: flex;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.colorPreviewBar {
+  flex: 1;
+  height: 32px;
+  border-radius: var(--radius-sm);
+}
+
+.colorPreviewBarSoft {
+  flex: 1;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+}
+
+/* ── Modal Form ── */
+
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.deleteWarning {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ── Animation ── */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Mobile ── */
+
+@media (max-width: 640px) {
+  .sectionIcon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .sectionIcon svg {
+    width: 16px;
+    height: 16px;
+  }
+}

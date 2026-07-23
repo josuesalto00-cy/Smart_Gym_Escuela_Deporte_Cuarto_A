@@ -1,0 +1,156 @@
+.section {
+  margin-top: 24px;
+}
+
+.divider {
+  height: 1px;
+  background: var(--color-border);
+  margin: 24px 0;
+}
+
+.sectionHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.sectionDescription {
+  font-size: 13px;
+  color: var(--color-text-tertiary);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.toolbarSearch {
+  flex: 1;
+  min-width: 200px;
+}
+
+.toolbarFilter {
+  min-width: 140px;
+}
+
+.toolbarSort {
+  min-width: 140px;
+}
+
+.count {
+  font-size: 13px;
+  color: var(--color-text-tertiary);
+  white-space: nowrap;
+}
+
+.tableWrapper {
+  margin-top: 12px;
+}
+
+.tableActions {
+  display: flex;
+  gap: 4px;
+}
+
+.actionBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-tertiary);
+  transition: background 0.2s, color 0.2s;
+}
+
+.actionBtn:hover {
+  background: var(--color-bg-surface-hover);
+  color: var(--color-text-primary);
+}
+
+.actionBtn.view:hover {
+  color: var(--color-info);
+}
+
+.actionBtn.edit:hover {
+  color: var(--color-primary);
+}
+
+.actionBtn.delete:hover {
+  color: var(--color-error);
+}
+
+.drawerSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.drawerLabel {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.drawerValue {
+  font-size: 14px;
+  color: var(--color-text-primary);
+  line-height: 1.5;
+}
+
+.drawerGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.drawerGridItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.booleanTrue {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.booleanFalse {
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .toolbarSearch,
+  .toolbarFilter,
+  .toolbarSort {
+    min-width: unset;
+    width: 100%;
+  }
+
+  .count {
+    text-align: center;
+  }
+
+  .drawerGrid {
+    grid-template-columns: 1fr;
+  }
+}

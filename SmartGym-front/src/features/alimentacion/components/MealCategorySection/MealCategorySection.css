@@ -1,0 +1,31 @@
+.meal-category {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.meal-category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.meal-category-name {
+  font-family: var(--font-title);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.meal-category-kcal {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--color-text-tertiary);
+}
+
+.meal-category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
